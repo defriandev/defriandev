@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello! I'm Defrian Bagus Dewanta Putra, a Frontend Enthusiast from Indonesia pursuing a degree in D4 Teknik Informatika at Universitas Airlangga.<br><br>My journey in software development began with a curiosity for how design, data, and code converge to deliver seamless human interactions on the web. Over the course of my academic and practical projects, I have focused on mastering modern JavaScript/TypeScript ecosystems, specifically React, Next.js, and Tailwind CSS.
+Hello! I'm Defrian Bagus Dewanta Putra, a Frontend Developer and D4 Teknik Informatika student at Universitas Airlangga (expected graduation 2027, GPA 3.03/4.00).<br><br>My journey in software development began with a curiosity for how design, data, and code converge to deliver seamless human interactions on the web. Over the course of my academic and practical projects, I have focused on mastering modern JavaScript/TypeScript ecosystems, specifically React, Next.js, and Tailwind CSS.
 
 
 ## 🌐 Socials:
